@@ -29,7 +29,7 @@ namespace bevetelekGUI
             }
             else
             {
-                if (File.Exists("bevetelek.csb"))
+                if (File.Exists("bevetelek.csv"))
                 {
                     FileStream fs = new FileStream("bevetelek.csv", FileMode.Append);
                     StreamWriter sw = new StreamWriter(fs, Encoding.UTF8);
@@ -64,6 +64,20 @@ namespace bevetelekGUI
             {
                 dtdatum.Text = DateTime.Now.ToString("yyyy.MM.dd");
                 txosszeg.Clear();
+            }
+        }
+
+        private void txosszeg_TextChanged(object sender, EventArgs e)
+        {
+            try
+            {
+                int szam = Convert.ToInt32(txosszeg.Text);
+            }
+            catch
+            {
+                MessageBox.Show("Csak számot adhat meg!", "HIBA", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                txosszeg.Clear();
+                txosszeg.Focus();
             }
         }
     }

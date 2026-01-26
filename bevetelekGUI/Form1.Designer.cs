@@ -50,6 +50,7 @@
             this.txosszeg.Name = "txosszeg";
             this.txosszeg.Size = new System.Drawing.Size(100, 19);
             this.txosszeg.TabIndex = 1;
+            this.txosszeg.TextChanged += new System.EventHandler(this.txosszeg_TextChanged);
             // 
             // label1
             // 

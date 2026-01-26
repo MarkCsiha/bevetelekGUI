@@ -32,7 +32,7 @@
             this.datum = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.osszeg = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.label1 = new System.Windows.Forms.Label();
+            this.lbhonap = new System.Windows.Forms.Label();
             this.cbhonap = new System.Windows.Forms.ComboBox();
             this.rbhavi = new System.Windows.Forms.RadioButton();
             this.rbosszes = new System.Windows.Forms.RadioButton();
@@ -73,7 +73,7 @@
             // 
             // groupBox1
             // 
-            this.groupBox1.Controls.Add(this.label1);
+            this.groupBox1.Controls.Add(this.lbhonap);
             this.groupBox1.Controls.Add(this.cbhonap);
             this.groupBox1.Controls.Add(this.rbhavi);
             this.groupBox1.Controls.Add(this.rbosszes);
@@ -83,14 +83,14 @@
             this.groupBox1.TabIndex = 1;
             this.groupBox1.TabStop = false;
             // 
-            // label1
+            // lbhonap
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(74, 110);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(57, 16);
-            this.label1.TabIndex = 3;
-            this.label1.Text = "Hónap:";
+            this.lbhonap.AutoSize = true;
+            this.lbhonap.Location = new System.Drawing.Point(74, 110);
+            this.lbhonap.Name = "lbhonap";
+            this.lbhonap.Size = new System.Drawing.Size(48, 13);
+            this.lbhonap.TabIndex = 3;
+            this.lbhonap.Text = "Hónap:";
             // 
             // cbhonap
             // 
@@ -98,7 +98,7 @@
             this.cbhonap.FormattingEnabled = true;
             this.cbhonap.Location = new System.Drawing.Point(137, 102);
             this.cbhonap.Name = "cbhonap";
-            this.cbhonap.Size = new System.Drawing.Size(121, 24);
+            this.cbhonap.Size = new System.Drawing.Size(121, 21);
             this.cbhonap.TabIndex = 2;
             // 
             // rbhavi
@@ -106,18 +106,19 @@
             this.rbhavi.AutoSize = true;
             this.rbhavi.Location = new System.Drawing.Point(27, 67);
             this.rbhavi.Name = "rbhavi";
-            this.rbhavi.Size = new System.Drawing.Size(60, 20);
+            this.rbhavi.Size = new System.Drawing.Size(51, 17);
             this.rbhavi.TabIndex = 1;
             this.rbhavi.TabStop = true;
             this.rbhavi.Text = "Havi";
             this.rbhavi.UseVisualStyleBackColor = true;
+            this.rbhavi.CheckedChanged += new System.EventHandler(this.rbhavi_CheckedChanged);
             // 
             // rbosszes
             // 
             this.rbosszes.AutoSize = true;
             this.rbosszes.Location = new System.Drawing.Point(27, 27);
             this.rbosszes.Name = "rbosszes";
-            this.rbosszes.Size = new System.Drawing.Size(79, 20);
+            this.rbosszes.Size = new System.Drawing.Size(65, 17);
             this.rbosszes.TabIndex = 0;
             this.rbosszes.TabStop = true;
             this.rbosszes.Text = "Összes";
@@ -130,7 +131,7 @@
             this.lbtetelszam.ForeColor = System.Drawing.Color.Red;
             this.lbtetelszam.Location = new System.Drawing.Point(387, 215);
             this.lbtetelszam.Name = "lbtetelszam";
-            this.lbtetelszam.Size = new System.Drawing.Size(160, 25);
+            this.lbtetelszam.Size = new System.Drawing.Size(130, 20);
             this.lbtetelszam.TabIndex = 2;
             this.lbtetelszam.Text = "Tételek száma:";
             // 
@@ -141,13 +142,13 @@
             this.lbosszeg.ForeColor = System.Drawing.Color.Red;
             this.lbosszeg.Location = new System.Drawing.Point(387, 258);
             this.lbosszeg.Name = "lbosszeg";
-            this.lbosszeg.Size = new System.Drawing.Size(139, 25);
+            this.lbosszeg.Size = new System.Drawing.Size(112, 20);
             this.lbosszeg.TabIndex = 3;
             this.lbosszeg.Text = "Összbevétel:";
             // 
             // frmstatisztika
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(748, 450);
             this.Controls.Add(this.lbosszeg);
@@ -158,6 +159,7 @@
             this.Name = "frmstatisztika";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Statisztika";
+            this.Load += new System.EventHandler(this.frmstatisztika_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgadatok)).EndInit();
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
@@ -174,7 +176,7 @@
         private System.Windows.Forms.GroupBox groupBox1;
         private System.Windows.Forms.RadioButton rbhavi;
         private System.Windows.Forms.RadioButton rbosszes;
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label lbhonap;
         private System.Windows.Forms.ComboBox cbhonap;
         private System.Windows.Forms.Label lbtetelszam;
         private System.Windows.Forms.Label lbosszeg;

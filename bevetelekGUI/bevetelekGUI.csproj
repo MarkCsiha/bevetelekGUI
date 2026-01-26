@@ -59,6 +59,12 @@
     <Compile Include="frmfomenu.Designer.cs">
       <DependentUpon>frmfomenu.cs</DependentUpon>
     </Compile>
+    <Compile Include="frmstat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmstat.Designer.cs">
+      <DependentUpon>frmstat.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmstatisztika.cs">
       <SubType>Form</SubType>
     </Compile>
